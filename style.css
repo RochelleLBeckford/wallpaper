@@ -71,7 +71,7 @@ h2 {
 
 /* & This will style the horizontal line or dividing line on the title webpage */
 .title-divider {
-    width:30%;
+    width:60%;
     height: 12px;
     background: linear-gradient(90deg, #a9f1df 25%, #ffbbbb 75%)no-repeat;
     border: none;
