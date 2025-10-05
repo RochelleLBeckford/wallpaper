@@ -1,0 +1,116 @@
+/* & This will style the font of the entire webpage */
+* {
+    font-family: "Caviar Dreams";
+    font-style: italic;
+    letter-spacing: .1em;
+}
+
+/* & This will style the entire webpage */
+body {
+    /* ~ Colors inspired by my VS Code Theme */
+    background-color: #393a55;
+    color: #ff9eb5;
+    /* ~ This will remove the default broswer spacing */
+    margin: 0;
+    padding: 0;
+}
+
+/* & This will create a flex container */
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* & This will style the header images */
+.img-header {
+    width: 200px;
+    height: 300px;
+    border: 5px solid #ff9eb5;
+    padding: 8px;
+}
+
+h1 {
+    background-color: #ff9eb5;
+    color: whitesmoke;
+    padding: 10px;
+    border: 5px solid whitesmoke;
+}
+
+/* & This will flex the unordered lists in the <nav> element */
+.nav-bar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+
+/* & This will change the color of all the links on the webpage */
+a {
+    color: #ff9eb5;
+    text-decoration: none;
+}
+
+/* & This will style the horizontal line or dividing sections on the webpage */
+.section-divider {
+    width: 85%;
+    height: 12px;
+    background: linear-gradient(90deg, #a9f1df 25%, #ffbbbb 75%)no-repeat;
+    border: none;
+}
+
+/* & This will style the list elements in the nav-bar */
+.nav-list {
+    border: 5px solid;
+    padding: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* & This will style the horizontal line or dividing line on the title webpage */
+.title-divider {
+    width:30%;
+    height: 12px;
+    background: linear-gradient(90deg, #a9f1df 25%, #ffbbbb 75%)no-repeat;
+    border: none;
+}
+
+/* & This will style the <li> element and the <li> marker */
+li {
+    list-style: circle;
+}
+
+li::marker {
+    font-size: 1.6em;
+}
+
+/* div {
+    background-image: url("https://cdn.pixabay.com/photo/2017/08/10/19/13/city-skyline-2626619_960_720.jpg");
+} */
+
+/* & This will style the footer section of the webpage */
+footer {
+    text-align: center;
+    bottom: 0;
+    padding: 20px;
+}
+
+/* & This will style the <div> element with the id="outer" */
+#outer {
+    width: 500px;
+    height: 500px;
+    background-color: #ff9eb5;
+    margin-left: 25%;
+}
+
+/* & This will style the <div> element with the id="inner" */
+#inner {
+    width: 400px;
+    height: 400px;
+    background-image: url("img/i-panda.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 25%;
+}

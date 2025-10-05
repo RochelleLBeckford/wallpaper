@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- & Title of the webpage -->
+    <title>Ex. 10 Wallpaper</title>
+    <!-- & Link to the .css file -->
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- & Header
+    ~ The space near the top of the webpage that will make it easier to understand and navigate
+        ~ website logo
+        ~ title of the webpage
+        ~ search bar
+        ~ links to other parts of the website
+        ~ a button to sign into the webpage
+    -->
+    <header>
+        <!-- & Heading
+        ~ This will be the section for the title of the webpage along with logos
+        -->
+        <heading class="flex-container">
+            <figure>
+                <img
+                    src="img/a-bamboo-pink-sake-and-cherry-blossom-scroll.png"
+                    alt="Bamboo forest pink sake and cherry blossom scroll"
+                    class="img-header"
+                >
+            </figure>
+            <h1>Wallpaper</h1>
+            <figure>
+                <img
+                    src="img/a-bamboo-pink-sake-and-cherry-blossom-scroll.png"
+                    alt="Bamboo forest pink sake and cherry blossom scroll"
+                    class="img-header"
+                >
+            </figure>
+        </heading>
+
+        <!-- & Navbar
+        ~ Links that will navigate to the other sections of the webpage
+        ~ These are usually an ordered list and/or an unordered list
+        -->
+        <nav>
+        <ul class="nav-bar">
+                <li class="nav-list">
+                    <a href="#bg-color-section">🌸 BG Color 🌸</a>
+                </li>
+                <li class="nav-list">
+                    <a href="#bg-image-section">🍵 BG Image 🍵</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & Main
+    ~ This is where the amin information of the webpage will go
+    ~ i.e. About the different aspects of background in CSS
+    -->
+    <main>
+        <!-- & Section
+        ~ This group together pieces of similar information together
+        ~ i.e. A section about background-color and background-image
+        -->
+        <!-- & This section will be about the background-color property -->
+        <section>
+            <br>
+            <h2 id="bg-color-section"># BG Color</h2>
+            <hr class="title-divider">
+            <br>
+
+            <ul>
+                <li>
+                    Using CSS it is possible to "paint" the backgrounds of a page elements with colors
+                </li>
+                <li>
+                    The syntax for using the background-color property is as follows:
+                    <ul>
+                        <li>
+                            <img
+                                src="img/b-background-color-syntax.png"
+                                alt="Background-color Property Syntax"
+                                width="400"
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    Assuming that for the rendered result that each div is 250px-wide and 250px-tall:
+                    <ul>
+                        <li>
+                            <img
+                                src="img/c-rendered-result.png"
+                                alt="Rendered result"
+                                width="400"
+                            >
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+        <br>
+        <hr class="section-divider">
+        <br>
+
+        <!-- & This section will be about the background-image property -->
+        <section>
+            <br>
+            <h2 id="bg-image-section"># BG Image</h2>
+            <hr class="title-divider">
+            <br>
+
+            <ul>
+                <li>
+                    Colors aren't the only thing that can be used as a background for elements
+                </li>
+                <li>
+                    This is &lt;div&gt; has a header:
+                    <ul>
+                        <li>
+                            <img
+                                src="img/d-div-element-with-header.png"
+                                alt="Div element with a header"
+                                width="400"
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    A backgound image can be added behind it using the following syntax:
+                    <ul>
+                        <li>
+                            <img
+                                src="img/e-background-image-syntax.png"
+                                alt="Background-image Syntax"
+                                width="350"
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    The value for the background-image property uses url() function which accepts a URL or file path to an image. As long as the path is valid it will appear:
+                    <ul>
+                        <li>
+                            <img
+                                src="img/f-rendered-result-background-image-url-function.png"
+                                alt="Rendered result using background-image property with url() function"
+                                width="400"
+                            >
+                        </li>
+                        <li>
+                            Sometimes the original size of the image might be too large for the background. The background-size property can help with this:
+                            <ul>
+                                <li>
+                                    <img
+                                        src="img/g-backgroung-size-syntax.png"
+                                        alt="Background-size syntax"
+                                        width="300"
+                                    >
+                                </li>
+                                <li>
+                                    This property will scale the image down to fit inside its container. With "contain", the image will not be cropped; the "cover" value will crop the image
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    Background images may repeat if the container is larger than the image. To prevent this, and have only one image in the container, use the "background-repeat" property, then followed by the "no-repeat" option:
+                    <ul>
+                        <li>
+
+                            <img
+                                src="img/h-backgrond-repeat-syntax.png"
+                                alt="Background-repeat syntax"
+                                width="300"
+                            >
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & Footer
+    ~ This is where important information will go that is not suitable for the <header> element
+        ~ Footnotes
+        ~ Links to extended resources
+            ~ In the <a> element -> use the following for the href attribute
+    -->
+    <footer>
+        <!-- & &copy; -> This is the symbol for copyright -->
+        &copy; 2025 EtariaL33. All rights reserved.
+    </footer>
+</body>
+</html>
