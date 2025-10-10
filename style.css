@@ -1,6 +1,7 @@
 /* & This will style the font of the entire webpage */
 * {
-    font-family: "Caviar Dreams";
+    /* font-family: "Caviar Dreams"; */
+    font-family: "Poiret One";
     font-style: italic;
     letter-spacing: .1em;
 }
@@ -9,7 +10,7 @@
 body {
     /* ~ Colors inspired by my VS Code Theme */
     background-color: #393a55;
-    color: #ff9eb5;
+    color: #ffb7c3;
     /* ~ This will remove the default broswer spacing */
     margin: 0;
     padding: 0;
@@ -26,12 +27,12 @@ body {
 .img-header {
     width: 200px;
     height: 300px;
-    border: 5px solid #ff9eb5;
+    border: 5px solid #ffb7c3;
     padding: 8px;
 }
 
 h1 {
-    background-color: #ff9eb5;
+    background-color: #ffb7c3;
     color: whitesmoke;
     padding: 10px;
     border: 5px solid whitesmoke;
@@ -47,7 +48,7 @@ h1 {
 
 /* & This will change the color of all the links on the webpage */
 a {
-    color: #ff9eb5;
+    color: #ffb7c3;
     text-decoration: none;
 }
 
@@ -55,7 +56,7 @@ a {
 .section-divider {
     width: 85%;
     height: 12px;
-    background: linear-gradient(90deg, #a9f1df 25%, #ffbbbb 75%)no-repeat;
+    background: linear-gradient(90deg, #d5ffc9 25%, #ffb7c3 75%)no-repeat;
     border: none;
 }
 
@@ -73,7 +74,7 @@ h2 {
 .title-divider {
     width:60%;
     height: 12px;
-    background: linear-gradient(90deg, #a9f1df 25%, #ffbbbb 75%)no-repeat;
+    background: linear-gradient(90deg, #d5ffc9 25%, #ffb7c3 75%)no-repeat;
     border: none;
 }
 
@@ -101,7 +102,7 @@ footer {
 #outer {
     width: 500px;
     height: 500px;
-    background-color: #ff9eb5;
+    background-color: #ffb7c3;
     margin-left: 25%;
 }
 
